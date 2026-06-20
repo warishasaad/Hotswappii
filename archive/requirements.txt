@@ -1,0 +1,16 @@
+presidio-analyzer[transformers]
+presidio-analyzer[gliner]
+presidio-anonymizer
+streamlit
+streamlit-tags
+pandas
+python-dotenv
+st-annotated-text
+torch
+torchvision
+openai
+poetry
+nervaluate
+spacy
+django
+gliner
